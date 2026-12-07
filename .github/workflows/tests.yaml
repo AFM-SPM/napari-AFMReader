@@ -39,7 +39,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install and setup uv with python
-        uses: astral-sh/setup-uv@v10.4.0
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           activate-environment: true
           python-version: ${{ matrix.python-version }}
